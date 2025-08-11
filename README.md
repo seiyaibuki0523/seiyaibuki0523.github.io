@@ -1,0 +1,1 @@
+# seiyaibuki0523.github.io
